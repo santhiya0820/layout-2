@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="shopping.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="top-bar">
+        Unlock joy with extra discount on eGift card shop now
+    </div>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="logo.png" alt="logo" width="200" class="me-2" width="600">
+            </a>
+
+            <!-- Toggler -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link fw-bold" href="home.html">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="arrival.html">NEW ARRIVALS</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="categries.html">CATEGORIES</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="bridal.html">BRIDAL</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="craft.html">CRAFT</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="contact.html">CONTACT</a></li>
+                </ul>
+
+                <!-- Search Box -->
+                <form class="d-flex me-3">
+                    <div class="search-box d-flex align-items-center">
+                        <input type="text" class="form-control border-0" placeholder="Search">
+                        <i class="bi bi-search"></i>
+                    </div>
+                </form>
+
+                <!-- Icons -->
+                <div class="d-flex">
+                    <a href="login.html" class="me-3"><i class="bi bi-person fs-4"></i></a>
+                    <a href="shopping.html"><i class="bi bi-cart fs-4"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="box">
+        <hr>
+    </div>
+    <div class="cart-container">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4>Shopping Cart</h4>
+            <div class="remove-all">
+                <a href="#" class="text-danger text-decoration-underline">Remove all</a>
+            </div>
+        </div>
+
+        <!-- Item 1 -->
+        <div class="row align-items-center cart-item">
+            <div class="col-md-3">
+                <img src="s1.jpg" alt="Bridal Jewellery Set" class="item-img img-fluid">
+            </div>
+            <div class="col-md-6">
+                <h6>Bridal Jewellery Set</h6>
+                <div class="quantity-control d-flex align-items-center">
+                    <button>+</button>
+                    <span class="mx-2">10</span>
+                    <button>-</button>
+                </div>
+            </div>
+            <div class="col-md-3 text-md-end">
+                <p class="mb-1">Rs.75000</p>
+                <a href="#" class="remove-link">Remove</a>
+                <a href="payment.html"><button class="buy-btn">Buy Now</button></a>
+            </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="row align-items-center cart-item">
+            <div class="col-md-3">
+                <img src="c7.jpg" alt="Antique Bangles" class="item-img img-fluid">
+            </div>
+            <div class="col-md-6">
+                <h6>Antique Bangles</h6>
+                <div class="quantity-control d-flex align-items-center">
+                    <button>+</button>
+                    <span class="mx-2">10</span>
+                    <button>-</button>
+                </div>
+            </div>
+            <div class="col-md-3 text-md-end">
+                <p class="mb-1">Rs.75000</p>
+                <a href="#" class="remove-link">Remove</a>
+                <a href="payment.html"><button class="buy-btn">Buy Now</button></a>
+            </div>
+        </div>
+
+        <!-- Subtotal -->
+        <div class="subtotal">
+            Sub Total &nbsp;&nbsp; Rs.150000
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+
+                <!-- Logo -->
+                <div class="col-md-3 text-center mb-4">
+                    <img src="logo.png" alt="Logo" class="mb-2">
+                    <h6>JEWELRY</h6>
+                </div>
+
+                <!-- Online Shopping -->
+                <div class="col-md-3 mb-4">
+                    <h5>ONLINE SHOPPING</h5>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Categories</a></li>
+                        <li><a href="#">Bridal</a></li>
+                        <li><a href="#">Craft</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Useful Links -->
+                <div class="col-md-3 mb-4">
+                    <h5>USEFUL LINKS</h5>
+                    <ul>
+                        <li><a href="#">T&amp;C</a></li>
+                        <li><a href="add.html">Shipping & Delivery</a></li>
+                        <li><a href="#">Cancellation</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Return / Refunds</a></li>
+                        <li><a href="payment.html">Payments</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Us -->
+                <div class="col-md-3 mb-4">
+                    <h5>CONTACT US</h5>
+                    <p>
+                        Manek Ratna<br>
+                        3rd Floor, Block No. 304,<br>
+                        Ryna Arcade, Zakeria Road,<br>
+                        Malad (West), Mumbai, 400064
+                    </p>
+                    <p><i class="fa fa-phone"></i> +91 8879438031</p>
+                    <p><i class="fa fa-envelope"></i> info@manekratna.com</p>
+
+                    <h6>Keep In Touch</h6>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Payment + Delivery -->
+            <div class="row text-center mt-4">
+                <div class="col-md-6">
+                    <p class="payment-icons"><i class="fa fa-lock"></i> 100% SECURED PAYMENT GATEWAY</p>
+                </div>
+                <div class="col-md-6">
+                    <p class="payment-icons"><i class="fa fa-globe"></i> INTERNATIONAL DELIVERY</p>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>© 2021-2025 www.Manekratna.Com All Rights Reserved.</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

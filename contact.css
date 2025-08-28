@@ -1,0 +1,197 @@
+body {
+    background-color: white;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: rgb(107, 4, 4);
+    color: white;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.search-box {
+    border: 1px solid #b00;
+    border-radius: 4px;
+    padding: 5px 10px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+}
+
+.box {
+    color: #b00;
+}
+
+/* Background section */
+.contact-header {
+    background: linear-gradient(rgba(128, 0, 0, 0.8), rgba(128, 0, 0, 0.8)), url('h1.jpg') no-repeat center;
+    background-size: cover;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.contact-header h2 {
+    font-weight: bold;
+    font-size: 2.5rem;
+}
+
+/* Card design */
+.contact-card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+}
+
+.contact-card .card-body {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.contact-card i {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: gray;
+}
+
+/* Button design */
+.btn-custom {
+    background-color: #a40000;
+    color: #fff;
+    border-radius: 5px;
+    padding: 8px 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.btn-custom:hover {
+    background-color: #820000;
+    color: #fff;
+}
+
+.contact-section {
+    padding: 60px 0;
+}
+
+.contact-box {
+    background: #fff;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.contact-info {
+    padding: 30px;
+}
+
+.contact-info h3 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.contact-info hr {
+    margin: 10px 0 20px;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+}
+
+.contact-info i {
+    color: #000;
+    margin-right: 8px;
+    font-size: 1.2rem;
+}
+
+.map-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+footer {
+    background-color: #800000;
+    /* Dark Red */
+    color: #fff;
+    padding: 50px 0 20px;
+}
+
+footer h5 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer ul li {
+    margin-bottom: 10px;
+}
+
+footer ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer ul li a:hover {
+    text-decoration: underline;
+}
+
+.social-icons a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    margin: 5px;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    opacity: 0.8;
+}
+
+.social-icons .fa-facebook {
+    background: #3b5998;
+}
+
+.social-icons .fa-instagram {
+    background: #e4405f;
+}
+
+.social-icons .fa-whatsapp {
+    background: #25d366;
+}
+
+.footer-bottom {
+    border-top: 1px solid #ddd;
+    margin-top: 30px;
+    padding-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.payment-icons {
+    font-size: 18px;
+    font-weight: bold;
+}

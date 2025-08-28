@@ -1,0 +1,132 @@
+body {
+    background-color: white;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: rgb(107, 4, 4);
+    color: white;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.search-box {
+    border: 1px solid #b00;
+    border-radius: 4px;
+    padding: 5px 10px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+}
+
+.box {
+    color: #b00;
+}
+
+.product-card {
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.product-img {
+    height: 300px;
+    object-fit: cover;
+}
+
+.btn-custom {
+    border: 1px solid #b02a2a;
+    color: #b02a2a;
+    font-weight: 500;
+    margin: 5px;
+}
+
+.btn-custom:hover {
+    background-color: #b02a2a;
+    color: #fff;
+}
+
+footer {
+    background-color: #800000;
+    color: #fff;
+    padding: 50px 0 20px;
+}
+
+footer h5 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer ul li {
+    margin-bottom: 10px;
+}
+
+footer ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer ul li a:hover {
+    text-decoration: underline;
+}
+
+.social-icons a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    margin: 5px;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    opacity: 0.8;
+}
+
+.social-icons .fa-facebook {
+    background: #3b5998;
+}
+
+.social-icons .fa-instagram {
+    background: #e4405f;
+}
+
+.social-icons .fa-whatsapp {
+    background: #25d366;
+}
+
+.footer-bottom {
+    border-top: 1px solid #ddd;
+    margin-top: 30px;
+    padding-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.payment-icons {
+    font-size: 18px;
+    font-weight: bold;
+}

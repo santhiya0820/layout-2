@@ -1,0 +1,160 @@
+body {
+    background-color: white;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: rgb(107, 4, 4);
+    color: white;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.search-box {
+    border: 1px solid #b00;
+    border-radius: 4px;
+    padding: 5px 10px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+}
+
+.box {
+    color: #b00;
+}
+
+.cart-container {
+    background-color: #f8a8a8;
+    border-radius: 20px;
+    padding: 30px;
+    margin: 50px auto;
+    max-width: 800px;
+}
+
+.cart-item {
+    border-bottom: 1px solid #ddd;
+    padding: 20px 0;
+}
+
+.item-img {
+    max-width: 120px;
+    max-height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.quantity-control button {
+    background-color: #eee;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.buy-btn {
+    background-color: #a00;
+    color: #fff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+.remove-link {
+    color: #a00;
+    font-size: 14px;
+    display: block;
+    margin-top: 5px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.remove-all {
+    text-align: right;
+    font-size: 14px;
+}
+
+.subtotal {
+    font-weight: bold;
+    text-align: right;
+    padding-top: 20px;
+}
+
+footer {
+    background-color: #800000;
+    color: #fff;
+    padding: 50px 0 20px;
+}
+
+footer h5 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer ul li {
+    margin-bottom: 10px;
+}
+
+footer ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer ul li a:hover {
+    text-decoration: underline;
+}
+
+.social-icons a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    margin: 5px;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    opacity: 0.8;
+}
+
+.social-icons .fa-facebook {
+    background: #3b5998;
+}
+
+.social-icons .fa-instagram {
+    background: #e4405f;
+}
+
+.social-icons .fa-whatsapp {
+    background: #25d366;
+}
+
+.footer-bottom {
+    border-top: 1px solid #ddd;
+    margin-top: 30px;
+    padding-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.payment-icons {
+    font-size: 18px;
+    font-weight: bold;
+}

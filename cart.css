@@ -1,0 +1,19 @@
+.cart-icon {
+      color: #8B0000; 
+      font-size: 48px;
+    }
+
+    .notification {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background-color: #fff;
+    }
+
+    .message {
+      font-size: 20px;
+      font-weight: 500;
+      margin-left: 15px;
+      color: #000;
+    }
